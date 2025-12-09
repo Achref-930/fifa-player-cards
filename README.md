@@ -1,46 +1,56 @@
-# Getting Started with Create React App
+# FIFA Player Cards
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React TypeScript application displaying FIFA player cards with search, filter, and sort functionality.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Display 8 FIFA players with detailed information
+- Search players by name
+- Filter by team
+- Sort by rating or age
+- Responsive design for mobile and desktop
+- Bootstrap styling with custom animations
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- React 18
+- TypeScript
+- React Bootstrap
+- Bootstrap
+- PropTypes
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Installation
 
-### `npm test`
+1. Clone the repository
+2. Run `npm install`
+3. Run `npm start` for development
+4. Run `npm run build` for production
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Deployment
 
-### `npm run build`
+The project is built and ready for deployment. The `build/` folder contains the production files.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+For deployment options:
+- Netlify: Drag and drop the build folder
+- GitHub Pages: Use `gh-pages` package
+- Vercel: Connect repository
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Usage
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- View player cards in a responsive grid
+- Use search bar to find players by name
+- Select team from dropdown to filter
+- Click sort buttons to order by rating or age
 
-### `npm run eject`
+## MVP Criteria Met
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+✅ 8 player cards display
+✅ All player info shows
+✅ Mobile friendly
+✅ No console errors
+✅ Search works
+✅ Filter works
+✅ Smooth animations
+✅ Fast performance
+✅ Clean code
+✅ Deployed ready

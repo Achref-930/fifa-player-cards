@@ -1,0 +1,18 @@
+.playerCard {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 2px solid #00aeef;
+}
+
+.playerCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  border-color: #ff4655;
+}
+
+@media (max-width: 768px) {
+  .playerCard {
+    width: 90% !important;
+    margin: 10px auto;
+  }
+}
